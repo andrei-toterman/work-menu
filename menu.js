@@ -1,263 +1,263 @@
-// updated on 2026-12-06T05:52:11.032Z
+// updated on 2026-12-13T11:44:08.106Z
 const menu_per_day = {
-  "2026-12-07": [
+  "2026-12-14": [
     {
-      "name": "Braised lamb with dried fruit and golden couscous",
-      "description": "plums | raisins | roasted root vegetables\t\n\ntoppings: herbs | pomegranate",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/408/image/original/braised-lamb-with-dried-fruit-and-golden-couscous.png"
+      "name": "Caramelized pork belly, fresh salad and rice",
+      "description": "cucumber | carrot | ginger | tempeh \nTopping: crispy quinoa | mint",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/754/image/original/caramelized-pork-belly-fresh-salad-and-rice.png"
     },
     {
-      "name": "Braised eggplant with dried fruit and golden couscous",
-      "description": "plums | raisins | roasted root vegetables\t\n\ntoppings: herbs | pomegranate",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/407/image/original/braised-eggplant-with-dried-fruit-and-golden-couscous.png"
+      "name": "Veggie tray bake, tofu and white bean puree",
+      "description": "red beet | fennel | carrot | celeriac\n\ntoppings: basil oil | kervel\t",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/420/image/original/veggie-tray-bake-tofu-and-white-bean-puree.png"
     },
     {
-      "name": "Yellow splitpea soup",
-      "description": "lime",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/415/image/original/yellow-splitpea-soup.png"
+      "name": "Mushroom soup",
+      "description": "topping: croutons",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/122/image/original/mushroom-soup.png"
     },
     {
-      "name": "Lemon mousse with almond crumble and coulis",
+      "name": "Speculoos biscuit cheesecake",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/011/331/image/original/lemon-mousse-with-almond-crumble-and-coulis.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/013/557/image/original/speculoos-biscuit-cheesecake.png"
     },
     {
-      "name": "Indonesian coconut chicken with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/355/image/original/indonesian-coconut-chicken-with-rice-besengek.png"
+      "name": "Pasta pesto with chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/937/image/original/pasta-pesto-with-chicken-and-tomato.png"
     },
     {
-      "name": "Indonesian coconut PB chunks with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/354/image/original/indonesian-coconut-pb-chunks-with-rice-besengek.png"
+      "name": "Pasta pesto with PB chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/827/image/original/pasta-pesto-with-pb-chicken-and-tomato.png"
     },
     {
-      "name": "Indonesian steamed cake with mango cream",
+      "name": "Carrot cake with ginger frosting",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/281/image/original/indonesian-steamed-cake-with-mango-cream.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/640/image/original/carrot-cake-with-ginger-frosting.png"
     },
     {
-      "name": "Beef meatballs in tomato sauce sandwich",
-      "description": "cheese | tomato topping: basil",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/833/image/original/beef-meatballs-in-tomato-sauce-sandwich.png"
+      "name": "Chicken gyoza with spicy Thai noodles",
+      "description": "carrot | broccoli",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/553/image/original/chicken-gyoza-with-spicy-thai-noodles.png"
     },
     {
-      "name": "Fennel balls in tomato sauce sandwich",
-      "description": "PB cheese | tomato topping: basil",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/291/image/original/fennel-balls-in-tomato-sauce-sandwich.png"
+      "name": "PB gyoza with spicy Thai noodles",
+      "description": "carrot | broccoli",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/554/image/original/chicken-gyoza-with-spicy-thai-noodles.png"
     },
     {
-      "name": "Lemon mousse with almond crumble and coulis",
+      "name": "Speculoos biscuit cheesecake",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/011/331/image/original/lemon-mousse-with-almond-crumble-and-coulis.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/013/557/image/original/speculoos-biscuit-cheesecake.png"
     }
   ],
-  "2026-12-08": [
+  "2026-12-15": [
     {
-      "name": "Black pepper chicken with spiced cashew rice",
-      "description": "fennel | green beans | bell pepper | fish sauce\t\n\ntoppings: yogurt relish | lemon wedge\t",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/690/image/original/black-pepper-chicken-with-spiced-cashew-rice.png"
+      "name": "Rustic chicken bowl with pearl barley",
+      "description": "yellow carrot | cavolo nero\t \ntoppings: crispy chili oil | spring onion",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/012/533/image/original/rustic-chicken-bowl-with-pearl-barley.png"
     },
     {
-      "name": "Spiced chickpeas and crispy samosas",
-      "description": "spinach | mint salsa | cilantro yogurt\t\n\ntoppings: sweet & sour onion | pomegranate\t",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/467/image/original/spiced-chickpeas-and-crispy-samosas.png"
+      "name": "Tempeh in kecap sauce with coconut veggies and rice",
+      "description": "carrot | cucumber | bean sprouts\n\ntoppings: atjar tjampoer | cassave krupuk",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/753/image/original/tempeh-in-kecap-sauce-with-coconut-veggies-and-rice.png"
     },
     {
-      "name": "Tomato lentil soup",
-      "description": "topping: dukkah",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/707/image/original/tomato-lentil-soup.png"
+      "name": "Split pea soup",
+      "description": "topping: la vie bacon",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/013/691/image/original/split-pea-soup.png"
     },
     {
-      "name": "Grape cantaloupe and mango salad",
+      "name": "Kiwi, orange, apple and agave fruit salad",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/121/image/original/grape-cantaloupe-and-mango-salad.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/009/971/image/original/kiwi-orange-apple-and-agave-fruit-salad.png"
     },
     {
-      "name": "Indonesian coconut chicken with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/355/image/original/indonesian-coconut-chicken-with-rice-besengek.png"
+      "name": "Pasta pesto with chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/937/image/original/pasta-pesto-with-chicken-and-tomato.png"
     },
     {
-      "name": "Indonesian coconut PB chunks with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/354/image/original/indonesian-coconut-pb-chunks-with-rice-besengek.png"
+      "name": "Pasta pesto with PB chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/827/image/original/pasta-pesto-with-pb-chicken-and-tomato.png"
     },
     {
-      "name": "Indonesian steamed cake with mango cream",
+      "name": "Carrot cake with ginger frosting",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/281/image/original/indonesian-steamed-cake-with-mango-cream.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/640/image/original/carrot-cake-with-ginger-frosting.png"
     },
     {
-      "name": "Fried chicken sandwich with jalapeño relish",
-      "description": "cocktail sauce | iceberg | gurkin topping: chips",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/835/image/original/fried-chicken-sandwich-with-jalapeno-relish.png"
+      "name": "Loaded potato crispers with battered fish",
+      "description": "beetroot | celeriac | pickles\n\ntopping: chives",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/749/image/original/loaded-potato-crispers-with-battered-fish.png"
     },
     {
-      "name": "Fried PB chicken with jalapeño relish",
-      "description": "cocktail sauce | iceberg | gurkin topping: chips",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/836/image/original/fried-pb-chicken-with-jalapeno-relish.png"
+      "name": "Loaded potato crispers with PB battered fish",
+      "description": "beetroot | celeriac | pickles\n\ntopping: chives",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/748/image/original/loaded-potato-crispers-with-pb-battered-fish.png"
     },
     {
-      "name": "Grape cantaloupe and mango salad",
+      "name": "Kiwi, orange, apple and agave fruit salad",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/121/image/original/grape-cantaloupe-and-mango-salad.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/009/971/image/original/kiwi-orange-apple-and-agave-fruit-salad.png"
     }
   ],
-  "2026-12-09": [
+  "2026-12-16": [
     {
-      "name": "Rigatoni with spiced beef ragu",
-      "description": "carrot | celery | merquez\n\ntoppings: parmesan cheese ",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/138/image/original/rigatoni-with-spiced-beef-ragu.png"
+      "name": "Bell pepper stew with roasted potatoes and shrimp-style bites",
+      "description": "taggiasca olives | tomato  toppings: parsley | lemon wedge",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/757/image/original/bell-pepper-stew-with-roasted-potatoes-and-shrimp-style-bites.png"
     },
     {
-      "name": "Steamed silken tofu with spicy mushroom stirfry",
-      "description": "jasmine rice | black Chinese mushroom | carrot \t\n\ntopping: spring onion & crispy chilli oil\t",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/046/image/original/steamed-silken-tofu-with-spicy-mushroom-stirfry.png"
+      "name": "Baked lamb casserole with creamy yogurt (Tavë Kosi)",
+      "description": "rice | cherry tomato | green pepper\t\n\nTopping: parsley | tomato crumble\t\n\n",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/150/image/original/baked-lamb-casserole-with-creamy-yogurt-tave-kosi.png"
     },
     {
-      "name": "Roasted carrot soup with fennel and tomato",
-      "description": "sunflower seeds\t",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/104/image/original/roasted-carrot-soup-with-fennel-and-tomato.png"
+      "name": "Sweet potato and yellow bell pepper soup",
+      "description": "topping: crispy chickpeas",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/420/image/original/sweet-potato-and-yellow-bell-pepper-soup.png"
     },
     {
-      "name": "Grape cantaloupe and mango salad",
+      "name": "Kiwi, orange, apple and agave fruit salad",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/121/image/original/grape-cantaloupe-and-mango-salad.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/009/971/image/original/kiwi-orange-apple-and-agave-fruit-salad.png"
     },
     {
-      "name": "Indonesian coconut chicken with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/355/image/original/indonesian-coconut-chicken-with-rice-besengek.png"
+      "name": "Pasta pesto with chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/937/image/original/pasta-pesto-with-chicken-and-tomato.png"
     },
     {
-      "name": "Indonesian coconut PB chunks with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/354/image/original/indonesian-coconut-pb-chunks-with-rice-besengek.png"
+      "name": "Pasta pesto with PB chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/827/image/original/pasta-pesto-with-pb-chicken-and-tomato.png"
     },
     {
-      "name": "Indonesian steamed cake with mango cream",
+      "name": "Carrot cake with ginger frosting",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/281/image/original/indonesian-steamed-cake-with-mango-cream.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/640/image/original/carrot-cake-with-ginger-frosting.png"
     },
     {
-      "name": "Chicken sate with coconut rice",
-      "description": "peanut sauce | acar | veggies topping: krupuk",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/466/image/original/chicken-sate-with-coconut-rice.png"
+      "name": "Fried crispy chicken burger",
+      "description": "cucumber | tomato | bloody mary mayo\t",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/758/image/original/fried-crispy-chicken-burger.png"
     },
     {
-      "name": "Plant-based sate with coconut rice",
-      "description": "peanut sauce | acar | veggies topping: krupuk \t\n",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/467/image/original/plant-based-sate-with-coconut-rice.png"
+      "name": "Fried crispy PB chicken burger",
+      "description": "cucumber | tomato | bloody mary mayo\t",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/751/image/original/fried-crispy-pb-chicken-burger.png"
     },
     {
-      "name": "Grape cantaloupe and mango salad",
+      "name": "Kiwi, orange, apple and agave fruit salad",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/121/image/original/grape-cantaloupe-and-mango-salad.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/009/971/image/original/kiwi-orange-apple-and-agave-fruit-salad.png"
     }
   ],
-  "2026-12-10": [
+  "2026-12-17": [
     {
-      "name": "Chicken drumstick cassoulet with kale and beans",
-      "description": "green lentils | cavolo nero\t\n\ntoppings: chili pepper | salsa verde\t\t",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/885/image/original/chicken-drumstick-cassoulet-with-kale-and-beans.png"
+      "name": "Beef merguez in harissa sauce with roasted sweet potato",
+      "description": "kidney beans | tomato | fennel | broccoli\n\ntoppings: olive yoghurt sauce | cilantro & parsley mix ",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/461/image/original/beef-merguez-in-harissa-sauce-with-roasted-sweet-potato.png"
     },
     {
-      "name": "Spicy udon noodles and kimchi sauce",
-      "description": "zucchini noodles | roasted vegetables | shiitake\t\n\ntoppings: nori & white sesame seeds | spring onion\t",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/201/image/original/spicy-udon-noodles-and-kimchi-sauce.png"
+      "name": "Planted steak bites in harissa sauce with roasted sweet potato",
+      "description": "kidney beans | tomato | fennel | broccoli \n\ntoppings: olive yoghurt sauce | cilantro & parsley mix",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/458/image/original/planted-steak-bites-in-harissa-sauce-with-roasted-sweet-potato.png"
     },
     {
-      "name": "Miso soup with roasted cauliflower and lime",
-      "description": "bean sprouts",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/012/203/image/original/miso-soup-with-roasted-cauliflower-and-lime.png"
+      "name": "Harira soup",
+      "description": "lemon",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/117/image/original/harira-soup.png"
     },
     {
-      "name": "Maple and apple cake with miso caramel",
+      "name": "Cherry fudge brownie",
+      "description": "and a Cherry on Top!",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/522/image/original/cherry-fudge-brownie.png"
+    },
+    {
+      "name": "Pasta pesto with chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/937/image/original/pasta-pesto-with-chicken-and-tomato.png"
+    },
+    {
+      "name": "Pasta pesto with PB chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/827/image/original/pasta-pesto-with-pb-chicken-and-tomato.png"
+    },
+    {
+      "name": "Carrot cake with ginger frosting",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/726/image/original/maple-and-apple-cake-with-miso-caramel.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/640/image/original/carrot-cake-with-ginger-frosting.png"
     },
     {
-      "name": "Indonesian coconut chicken with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/355/image/original/indonesian-coconut-chicken-with-rice-besengek.png"
+      "name": "Bami with marinated pork belly",
+      "description": "mushrooms | bok choy | atjar\t",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/438/image/original/bami-with-marinated-pork-belly.png"
     },
     {
-      "name": "Indonesian coconut PB chunks with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/354/image/original/indonesian-coconut-pb-chunks-with-rice-besengek.png"
+      "name": "Bami with marinated tempeh",
+      "description": "mushrooms | bok choy | atjar\t",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/452/image/original/bami-with-marinated-tempeh.png"
     },
     {
-      "name": "Indonesian steamed cake with mango cream",
-      "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/281/image/original/indonesian-steamed-cake-with-mango-cream.png"
-    },
-    {
-      "name": "Beefstew with baked potato",
-      "description": "mayo | cabbage | apple Topping: parsley",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/831/image/original/beefstew-with-baked-potato.png"
-    },
-    {
-      "name": "PB stew with baked potato",
-      "description": "mayo | cabbage | apple topping: parsley",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/830/image/original/pb-stew-with-baked-potato.png"
-    },
-    {
-      "name": "Maple and apple cake with miso caramel",
-      "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/726/image/original/maple-and-apple-cake-with-miso-caramel.png"
+      "name": "Cherry fudge brownie",
+      "description": "and a Cherry on Top!",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/522/image/original/cherry-fudge-brownie.png"
     }
   ],
-  "2026-12-11": [
+  "2026-12-18": [
     {
-      "name": "Fish katsu curry with rice",
-      "description": "potato | carrot | onion \n\ntopping: pickled radish | spring onion",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/037/image/original/fish-katsu-curry-with-rice.png"
+      "name": "Spiced shrimps in seafood curry with pumpkin",
+      "description": "rice | parsnip | spring onion\n\ntopping:  cilantro",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/783/image/original/spiced-shrimps-in-seafood-curry-with-pumpkin.png"
     },
     {
-      "name": "Peanut stew with PB chicken bites",
-      "description": "potato | brussels sprouts | citrus yogurt\t\n\ntoppings: garden cress | vegetable chips\t",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/436/image/original/peanut-stew-with-pb-chicken-bites.png"
+      "name": "Creamy leek and parsnip gratin with crumble",
+      "description": "cannellini bean | vegetable gravy | la vie bacon\t\n\ntopping: chives oil | chervil\t\n\n",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/424/image/original/creamy-leek-and-parsnip-gratin-with-crumble.png"
     },
     {
-      "name": "Mustard turnip green soup",
-      "description": "mustard caviar",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/708/image/original/mustard-turnip-green-soup.png"
+      "name": "Indian lentil soup with garam masala",
+      "description": "Almonds",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/115/image/original/indian-lentil-soup-with-garam-masala.png"
     },
     {
-      "name": "Maple and apple cake with miso caramel",
+      "name": "Cherry fudge brownie",
+      "description": "and a Cherry on Top!",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/522/image/original/cherry-fudge-brownie.png"
+    },
+    {
+      "name": "Pasta pesto with chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/937/image/original/pasta-pesto-with-chicken-and-tomato.png"
+    },
+    {
+      "name": "Pasta pesto with PB chicken and tomato",
+      "description": "basil | dried tomatoes | olive oil \n\ntopping: rucola",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/827/image/original/pasta-pesto-with-pb-chicken-and-tomato.png"
+    },
+    {
+      "name": "Carrot cake with ginger frosting",
       "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/726/image/original/maple-and-apple-cake-with-miso-caramel.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/640/image/original/carrot-cake-with-ginger-frosting.png"
     },
     {
-      "name": "Indonesian coconut chicken with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/355/image/original/indonesian-coconut-chicken-with-rice-besengek.png"
+      "name": "Quesadilla minced beef",
+      "description": "bell pepper | sour cream",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/476/image/original/quesadilla-minced-beef.png"
     },
     {
-      "name": "Indonesian coconut PB chunks with rice (besengek)",
-      "description": "tofu | rice | beansprouts\n\ntoppings: cassave krupuk | celery leaf",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/354/image/original/indonesian-coconut-pb-chunks-with-rice-besengek.png"
+      "name": "Quesadilla with black beans and corn",
+      "description": "bell pepper | PB sour cream",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/475/image/original/quesadilla-with-black-beans-and-corn.png"
     },
     {
-      "name": "Indonesian steamed cake with mango cream",
-      "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/281/image/original/indonesian-steamed-cake-with-mango-cream.png"
-    },
-    {
-      "name": "Spicy chicken dumpling bowl",
-      "description": "broccoli | noodles | crispy chili oil topping: cilantro & spring onion mix",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/020/image/original/spicy-chicken-dumpling-bowl.png"
-    },
-    {
-      "name": "Spicy tofu dumpling bowl",
-      "description": "broccoli | noodles | crispy chili oil topping: cilantro & spring onion mix",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/019/image/original/spicy-tofu-dumpling-bowl.png"
-    },
-    {
-      "name": "Maple and apple cake with miso caramel",
-      "description": null,
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/726/image/original/maple-and-apple-cake-with-miso-caramel.png"
+      "name": "Cherry fudge brownie",
+      "description": "and a Cherry on Top!",
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/522/image/original/cherry-fudge-brownie.png"
     }
   ]
 };
