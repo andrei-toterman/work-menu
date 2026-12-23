@@ -1,4 +1,4 @@
-async function get_token() {
+async function getToken() {
     const url = 'https://api.joinprogram.com/oauth/token';
     const headers = {
         'accept': 'application/json, text/plain, */*',
@@ -14,7 +14,7 @@ async function get_token() {
         'sec-fetch-site': 'same-site',
         'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:137.0) Gecko/20100101 Firefox/137.0',
     };
-    const request_data = {
+    const requestData = {
         'client_id': '3',
         'client_secret': '2o3sF2uoTdp2fDDV1ol3jSV54fmngtZKNBrRf8Tg',
         'grant_type': 'client_credentials',
@@ -23,13 +23,13 @@ async function get_token() {
     const response = await fetch(url, {
         method: 'POST',
         headers: headers,
-        body: JSON.stringify(request_data),
+        body: JSON.stringify(requestData),
     });
 
     return await response.json().then((data) => data['access_token']);
 }
 
-async function get_menu(date, token) {
+async function getMenu(date, token) {
     const url = 'https://api.joinprogram.com/graphql?operationName=dailyMenu&requestId=1';
     const headers = {
         'accept': '*/*',
@@ -46,7 +46,7 @@ async function get_menu(date, token) {
         'sec-fetch-site': 'same-site',
         'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:137.0) Gecko/20100101 Firefox/137.0',
     };
-    const request_data = {
+    const requestData = {
         'operationName': 'dailyMenu',
         'query': 'query dailyMenu($clientID: ID!, $date: Date!, $filters: DailyMenuFilters) {\n  dailyMenu(clientID: $clientID, date: $date, filters: $filters) {\n    date\n    restaurants {\n      items {\n        ...DailyMenuItem\n        __typename\n      }\n      __typename\n    }\n    __typename\n  }\n}\n\nfragment DailyMenuItem on DailyMenuItem {\n  name\n  tagline\n  description\n  price\n  tags {\n    name\n    __typename\n  }\n  sources {\n    ...DailyMenuItemSourceIDs\n    __typename\n  }\n  context {\n    restaurantID\n    __typename\n  }\n  category: publicCategory {\n    id\n    name\n    __typename\n  }\n  allergens {\n    ...Allergen\n    __typename\n  }\n  nutrients {\n    ...Nutrient\n    __typename\n  }\n  additions {\n    ...Addition\n    __typename\n  }\n  images {\n    ...DailyMenuItemImages\n    __typename\n  }\n  stock {\n    ...ApiStockNumbers\n    __typename\n  }\n  __typename\n}\n\nfragment DailyMenuItemSourceIDs on DailyMenuItemSourceIDs {\n  menuEntry\n  menuEntryOccurrence\n  product\n  productVersion\n  __typename\n}\n\nfragment Allergen on Allergen {\n  id\n  name\n  icon\n  __typename\n}\n\nfragment Nutrient on Nutrient {\n  __typename\n  NutrientType {\n    __typename\n    id\n    name\n    unit\n  }\n  perHundredGram\n}\n\nfragment Addition on Addition {\n  id\n  name\n  price\n  __typename\n}\n\nfragment DailyMenuItemImages on DailyMenuItemImages {\n  original\n  square150\n  square300\n  square600\n  __typename\n}\n\nfragment ApiStockNumbers on StockNumbers {\n  amountTotalInitial\n  amountTotalCorrection\n  amountTotal\n  amountClaimed\n  amountIssued\n  amountReserved\n  amountAvailable\n  amountIssuable\n  isConstrained\n  isExhausted\n  isCorrected\n  __typename\n}',
         'variables': {
@@ -62,7 +62,7 @@ async function get_menu(date, token) {
     const response = await fetch(url, {
         method: 'POST',
         headers: headers,
-        body: JSON.stringify(request_data),
+        body: JSON.stringify(requestData),
     });
 
     const menu = await response.json();
@@ -73,7 +73,10 @@ async function get_menu(date, token) {
             if (item.description?.includes('Start your day the NYC way')) continue;
             items.push({
                 name: item.name,
-                description: item.description,
+                description: item.description
+                    ?.replace(/\t/g, '')
+                    .replace(/\n+/g, '\n')
+                    .trimEnd(),
                 image: item.images.original,
             });
         }
@@ -98,18 +101,26 @@ function getDateForDay(i) {
     return date;
 }
 
-const token = await get_token();
-const promises = [];
-for (let i = 0; i < 5; i++) {
-    const date = getDateForDay(i);
-    promises.push(get_menu(dateToStr(date), token));
+async function isHoliday(dateStr) {
+    const url = `https://randomapi.dev/api/holidays/check?country=NL&date=${dateStr}`;
+    const response = await fetch(url);
+    const data = await response.json();
+    return data.data.isPublicHoliday;
 }
 
-const menus = await Promise.all(promises);
-const menu_per_day = menus.reduce((obj, element, i) => {
-    const key = dateToStr(getDateForDay(i));
-    obj[key] = element;
+const token = await getToken();
+const allDates = [];
+for (let i = 0; i < 5; i++) {
+    allDates.push(dateToStr(getDateForDay(i)));
+}
+
+const holidayChecks = await Promise.all(allDates.map((date) => isHoliday(date)));
+const dates = allDates.filter((_, i) => !holidayChecks[i]);
+
+const menus = await Promise.all(dates.map((date) => getMenu(date, token)));
+const menuPerDay = menus.reduce((obj, element, i) => {
+    obj[dates[i]] = element;
     return obj;
 }, {});
 
-console.log(`// updated on ${new Date().toISOString()}\nconst menu_per_day = ${JSON.stringify(menu_per_day, null, 2)};`)
+console.log(`// updated on ${new Date().toISOString()}\nexport const menuPerDay = ${JSON.stringify(menuPerDay, null, 2)};`);
