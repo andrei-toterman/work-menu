@@ -54,7 +54,7 @@ async function getMenu(date, token) {
             'date': date,
             'filters': {
                 'productTypes': ['MEAL'],
-                'restaurants': ['17', '18', '19', '78'],
+                'restaurants': ['17', '18', '19', '222'],
             }
         },
     };
