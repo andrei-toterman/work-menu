@@ -1,4 +1,5 @@
-import 'https://esm.sh/@shoelace-style/shoelace@2.20.1';
+import 'https://esm.sh/@awesome.me/webawesome@3/dist/components/card/card.js';
+import 'https://esm.sh/@awesome.me/webawesome@3/dist/components/details/details.js';
 import { LitElement, html, css } from 'https://esm.sh/lit@3.3.3';
 import { menuPerDay } from './menu.js';
 
@@ -15,16 +16,16 @@ class MenuPage extends LitElement {
             grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
             gap: 20px;
         }
-        sl-card p { white-space: pre-line; margin: 0; }
+        wa-card p { white-space: pre-line; margin: 0; }
     `;
 
     render() {
         const renderItem = (item) => html`
-            <sl-card>
-                <img slot="image" src=${item.image} alt=${item.name}>
+            <wa-card>
+                <img slot="media" src=${item.image} alt=${item.name}>
                 <strong>${item.name}</strong>
                 <p>${item.description ?? 'No description available.'}</p>
-            </sl-card>
+            </wa-card>
         `;
 
         const today = new Date();
@@ -36,9 +37,9 @@ class MenuPage extends LitElement {
             });
 
             return html`
-                <sl-details summary=${formattedDate} ?open=${isToday}>
+                <wa-details summary=${formattedDate} ?open=${isToday}>
                     <div class="grid">${items.map(renderItem)}</div>
-                </sl-details>
+                </wa-details>
                 <br>
             `;
         };
