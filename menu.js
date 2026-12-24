@@ -1,20 +1,20 @@
-// updated on 2026-12-23T22:23:12.594Z
+// updated on 2026-12-24T09:40:06.877Z
 export const menuPerDay = {
   "2026-12-21": [
     {
       "name": "Egg salad sandwich with chives",
-      "description": "romaine | pizza chili crisp",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/922/image/original/egg-salad-sandwich-with-chives.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/922/image/original/egg-salad-sandwich-with-chives.png",
+      "description": "romaine | pizza chili crisp"
     },
     {
       "name": "Sandwich with smoky tempeh and Caesar spread",
-      "description": "romaine | vegan parmesan",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/954/image/original/sandwich-with-smoky-tempeh-and-caesar-spread.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/954/image/original/sandwich-with-smoky-tempeh-and-caesar-spread.png",
+      "description": "romaine | vegan parmesan"
     },
     {
       "name": "Chickpea sesame soup",
-      "description": "chervil",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/712/image/original/chickpea-sesame-soup.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/712/image/original/chickpea-sesame-soup.png",
+      "description": "chervil"
     },
     {
       "name": "Chocolate cream puffs with orange mousse",
@@ -22,8 +22,8 @@ export const menuPerDay = {
     },
     {
       "name": "Gado-Gado padang",
-      "description": "cucumbers",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/664/image/original/gado-gado-padang.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/664/image/original/gado-gado-padang.png",
+      "description": "cucumbers"
     },
     {
       "name": "Smoked PB chicken salad",
@@ -35,18 +35,18 @@ export const menuPerDay = {
     },
     {
       "name": "Spiced beef chili with pumpkin and corn rice",
-      "description": "black beans | pickled cabbage | jalapeño\ntoppings: sour cream | cilantro",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/792/image/original/spiced-beef-chili-with-pumpkin-and-corn-rice.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/792/image/original/spiced-beef-chili-with-pumpkin-and-corn-rice.png",
+      "description": "black beans | pickled cabbage | jalapeño\ntoppings: sour cream | cilantro"
     },
     {
       "name": "Hutspot with PB meatball and gravy",
-      "description": "pickle | potato mash | carrot\ntoppings: Dijon mustard | mizuna",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/793/image/original/hutspot-with-pb-meatball-and-gravy.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/793/image/original/hutspot-with-pb-meatball-and-gravy.png",
+      "description": "pickle | potato mash | carrot\ntoppings: Dijon mustard | mizuna"
     },
     {
       "name": "Chickpea sesame soup",
-      "description": "chervil",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/712/image/original/chickpea-sesame-soup.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/712/image/original/chickpea-sesame-soup.png",
+      "description": "chervil"
     },
     {
       "name": "Chocolate cream puffs with orange mousse",
@@ -54,13 +54,13 @@ export const menuPerDay = {
     },
     {
       "name": "Gochujang noodles with savoy cabbage and chicken",
-      "description": "peanut | veggies | sesame",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/915/image/original/gochujang-noodles-with-savoy-cabbage-and-chicken.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/915/image/original/gochujang-noodles-with-savoy-cabbage-and-chicken.png",
+      "description": "peanut | veggies | sesame"
     },
     {
       "name": "Gochujang noodles with savoy cabbage and tofu",
-      "description": "peanut | veggies | sesame",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/926/image/original/gochujang-noodles-with-savoy-cabbage-and-tofu.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/926/image/original/gochujang-noodles-with-savoy-cabbage-and-tofu.png",
+      "description": "peanut | veggies | sesame"
     },
     {
       "name": "Chocolate cream puffs with orange mousse",
@@ -70,18 +70,18 @@ export const menuPerDay = {
   "2026-12-22": [
     {
       "name": "Prosciutto and burrata sandwich",
-      "description": "tomato | arugula",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/947/image/original/prosciutto-and-burrata-sandwich.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/947/image/original/prosciutto-and-burrata-sandwich.png",
+      "description": "tomato | arugula"
     },
     {
       "name": "Roasted mushroom sandwich with cilantro mayo",
-      "description": "portobello | fermented cabbage",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/872/image/original/roasted-mushroom-sandwich-with-cilantro-mayo.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/872/image/original/roasted-mushroom-sandwich-with-cilantro-mayo.png",
+      "description": "portobello | fermented cabbage"
     },
     {
       "name": "Corn soup",
-      "description": "smoky croutons",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/713/image/original/corn-soup.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/713/image/original/corn-soup.png",
+      "description": "smoky croutons"
     },
     {
       "name": "Watermelon, cantaloupe and grape salad with ginger dressing",
@@ -89,8 +89,8 @@ export const menuPerDay = {
     },
     {
       "name": "Gado-Gado padang",
-      "description": "cucumbers",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/664/image/original/gado-gado-padang.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/664/image/original/gado-gado-padang.png",
+      "description": "cucumbers"
     },
     {
       "name": "Smoked PB chicken salad",
@@ -102,18 +102,18 @@ export const menuPerDay = {
     },
     {
       "name": "Red coconut curry with eggplant and chicken",
-      "description": "wild rice | bell pepper | lime\ntoppings: Thai basil | cashews",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/789/image/original/red-coconut-curry-with-eggplant-and-chicken.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/789/image/original/red-coconut-curry-with-eggplant-and-chicken.png",
+      "description": "wild rice | bell pepper | lime\ntoppings: Thai basil | cashews"
     },
     {
       "name": "Red coconut curry with eggplant and tofu",
-      "description": "wild rice | bell pepper | lime\ntoppings: Thai basil | cashews",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/790/image/original/red-coconut-curry-with-eggplant-and-tofu.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/790/image/original/red-coconut-curry-with-eggplant-and-tofu.png",
+      "description": "wild rice | bell pepper | lime\ntoppings: Thai basil | cashews"
     },
     {
       "name": "Corn soup",
-      "description": "smoky croutons",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/713/image/original/corn-soup.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/713/image/original/corn-soup.png",
+      "description": "smoky croutons"
     },
     {
       "name": "Watermelon, cantaloupe and grape salad with ginger dressing",
@@ -121,13 +121,13 @@ export const menuPerDay = {
     },
     {
       "name": "Roasted potato with Sloppy Joe (beef)",
-      "description": "corn | lettuce | cabbage | spring onion",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/914/image/original/roasted-potato-with-sloppy-joe-beef.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/914/image/original/roasted-potato-with-sloppy-joe-beef.png",
+      "description": "corn | lettuce | cabbage | spring onion"
     },
     {
       "name": "Roasted potato with PB Sloppy Joe",
-      "description": "corn | lettuce | cabbage | spring onion",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/924/image/original/roasted-potato-with-pb-sloppy-joe.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/924/image/original/roasted-potato-with-pb-sloppy-joe.png",
+      "description": "corn | lettuce | cabbage | spring onion"
     },
     {
       "name": "Watermelon, cantaloupe and grape salad with ginger dressing",
@@ -137,18 +137,18 @@ export const menuPerDay = {
   "2026-12-23": [
     {
       "name": "Mozzarella di bufala sandwich",
-      "description": "red pesto | spinach | olive oil",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/902/image/original/mozzarella-di-bufala-sandwich.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/902/image/original/mozzarella-di-bufala-sandwich.png",
+      "description": "red pesto | spinach | olive oil"
     },
     {
       "name": "Banh Mi-style tofu sandwich",
-      "description": "carrots | cucumber | cilantro",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/866/image/original/banh-mi-style-tofu-sandwich.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/866/image/original/banh-mi-style-tofu-sandwich.png",
+      "description": "carrots | cucumber | cilantro"
     },
     {
       "name": "Red bell pepper soup with gochujang",
-      "description": "Spring onion",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/937/image/original/red-bell-pepper-soup-with-gochujang.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/937/image/original/red-bell-pepper-soup-with-gochujang.png",
+      "description": "Spring onion"
     },
     {
       "name": "Watermelon, cantaloupe and grape salad with ginger dressing",
@@ -168,18 +168,18 @@ export const menuPerDay = {
     },
     {
       "name": "Slow-cooked beef with winter vegetables",
-      "description": "potato | celeriac | pappardelle | turkey bacon toppings: mint | extra virgin olive oil",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/877/image/original/slow-cooked-beef-with-winter-vegetables.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/877/image/original/slow-cooked-beef-with-winter-vegetables.png",
+      "description": "potato | celeriac | pappardelle | turkey bacon toppings: mint | extra virgin olive oil"
     },
     {
       "name": "Bean stew with crispy polenta and green walnut sauce",
-      "description": "eggplant | kidney beans | cilantro\ntoppings: crispy chili oil | pomegranate",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/993/image/original/bean-stew-with-crispy-polenta-and-green-walnut-sauce.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/997/image/original/bean-stew-with-crispy-polenta-and-green-walnut-sauce.png",
+      "description": "eggplant | kidney beans | cilantro\ntoppings: crispy chili oil | pomegranate"
     },
     {
       "name": "Red bell pepper soup with gochujang",
-      "description": "Spring onion",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/937/image/original/red-bell-pepper-soup-with-gochujang.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/937/image/original/red-bell-pepper-soup-with-gochujang.png",
+      "description": "Spring onion"
     },
     {
       "name": "Watermelon, cantaloupe and grape salad with ginger dressing",
@@ -187,13 +187,13 @@ export const menuPerDay = {
     },
     {
       "name": "Sushi rice, marinated salmon and spicy carrot",
-      "description": "edamame bean | oyster sauce | cucumber topping: nori | miso mayonnaise",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/927/image/original/sushi-rice-marinated-salmon-and-spicy-carrot.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/995/image/original/sushi-rice-marinated-salmon-and-spicy-carrot.png",
+      "description": "edamame bean | oyster sauce | cucumber topping: nori | miso mayonnaise"
     },
     {
       "name": "Sushi rice, marinated mushroom and spicy carrots",
-      "description": "edamame bean | teriyaki sauce | cucumber topping: nori | miso mayonnaise",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/916/image/original/sushi-rice-marinated-mushroom-and-spicy-carrots.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/996/image/original/sushi-rice-marinated-mushroom-and-spicy-carrots.png",
+      "description": "edamame bean | teriyaki sauce | cucumber topping: nori | miso mayonnaise"
     },
     {
       "name": "Watermelon, cantaloupe and grape salad with ginger dressing",
@@ -203,18 +203,18 @@ export const menuPerDay = {
   "2026-12-24": [
     {
       "name": "Roast beef sandwich",
-      "description": "black pepper mayo | onion compote",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/486/image/original/roast-beef-sandwich.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/486/image/original/roast-beef-sandwich.png",
+      "description": "black pepper mayo | onion compote"
     },
     {
       "name": "PB chicken salad sandwich",
-      "description": "romain lettuce | cucumber | shiitake",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/963/image/original/pb-chicken-salad-sandwich.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/963/image/original/pb-chicken-salad-sandwich.png",
+      "description": "romain lettuce | cucumber | shiitake"
     },
     {
       "name": "Roasted pumpkin soup with sage",
-      "description": "pumpkin seeds",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/108/image/original/roasted-pumpkin-soup-with-sage.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/108/image/original/roasted-pumpkin-soup-with-sage.png",
+      "description": "pumpkin seeds"
     },
     {
       "name": "Matcha pudding with cherry compote and almond praline",
@@ -234,18 +234,18 @@ export const menuPerDay = {
     },
     {
       "name": "Chicken rollade with vadouvan-roasted cabbage",
-      "description": "celeriac–potato mash | mushroom gravy \nTopping: chives | cranberry compote",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/728/image/original/chicken-rollade-with-vadouvan-roasted-cabbage.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/728/image/original/chicken-rollade-with-vadouvan-roasted-cabbage.png",
+      "description": "celeriac–potato mash | mushroom gravy \nTopping: chives | cranberry compote"
     },
     {
       "name": "Mushroom ramen with PB mince and pumpkin",
-      "description": "rice noodles | lemongrass | cavolo nero\ntoppings: La Vie crumble | spring onion",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/851/image/original/mushroom-ramen-with-pb-mince-and-pumpkin.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/851/image/original/mushroom-ramen-with-pb-mince-and-pumpkin.png",
+      "description": "rice noodles | lemongrass | cavolo nero\ntoppings: La Vie crumble | spring onion"
     },
     {
       "name": "Roasted pumpkin soup with sage",
-      "description": "pumpkin seeds",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/108/image/original/roasted-pumpkin-soup-with-sage.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/014/108/image/original/roasted-pumpkin-soup-with-sage.png",
+      "description": "pumpkin seeds"
     },
     {
       "name": "Matcha pudding with cherry compote and almond praline",
@@ -253,13 +253,13 @@ export const menuPerDay = {
     },
     {
       "name": "Flatbread with spiced minced lamb and yoghurt sauce",
-      "description": "cucumber | iceberg salad | cabbage\ntopping: crispy za'atar chickpeas",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/788/image/original/flatbread-with-spiced-minced-lamb-and-yoghurt-sauce.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/788/image/original/flatbread-with-spiced-minced-lamb-and-yoghurt-sauce.png",
+      "description": "cucumber | iceberg salad | cabbage\ntopping: crispy za'atar chickpeas"
     },
     {
       "name": "Flatbread with PB döner and yoghurt sauce",
-      "description": "cucumber | iceberg salad | cabbage\ntopping: crispy za'atar chickpeas",
-      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/787/image/original/flatbread-with-pb-doner-and-yoghurt-sauce.png"
+      "image": "https://join-program.s3.eu-west-1.amazonaws.com/./App/Models/ProductVersionImage/000/015/787/image/original/flatbread-with-pb-doner-and-yoghurt-sauce.png",
+      "description": "cucumber | iceberg salad | cabbage\ntopping: crispy za'atar chickpeas"
     },
     {
       "name": "Matcha pudding with cherry compote and almond praline",
